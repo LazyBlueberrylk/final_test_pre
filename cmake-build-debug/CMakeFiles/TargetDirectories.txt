@@ -1,0 +1,7 @@
+C:/Users/19201/CLionProjects/final_test_pre/cmake-build-debug/CMakeFiles/final_test_pre.dir
+C:/Users/19201/CLionProjects/final_test_pre/cmake-build-debug/CMakeFiles/new_target.dir
+C:/Users/19201/CLionProjects/final_test_pre/cmake-build-debug/CMakeFiles/new_target1.dir
+C:/Users/19201/CLionProjects/final_test_pre/cmake-build-debug/CMakeFiles/new_target2.dir
+C:/Users/19201/CLionProjects/final_test_pre/cmake-build-debug/CMakeFiles/new_target3.dir
+C:/Users/19201/CLionProjects/final_test_pre/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/19201/CLionProjects/final_test_pre/cmake-build-debug/CMakeFiles/rebuild_cache.dir

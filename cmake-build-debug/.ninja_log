@@ -1,0 +1,9 @@
+# ninja log v6
+2	316	7576757592894887	CMakeFiles/new_target.dir/qsort_bsearch.c.obj	2f9fd9a9af497b0c
+317	677	7576757596044922	new_target.exe	e1d3193b115364ca
+317	603	7576801231189064	new_target1.exe	80ac65762afe0ce8
+2	316	7576801228039337	CMakeFiles/new_target1.dir/test2_t3.c.obj	6cc98507817a2b30
+1	505	7576922040829849	CMakeFiles/new_target2.dir/ddl.c.obj	560f540f9160e8bf
+506	899	7576922045884406	new_target2.exe	12331f2340719776
+1	1564	7576945917236174	CMakeFiles/new_target3.dir/kaka.c.obj	b6ee40fc0ee7b45
+1565	7524	7576945932878845	new_target3.exe	9d338fd2fac4e1c9
